@@ -1,0 +1,357 @@
+{
+  "categories": [
+    "Identité visuelle",
+    "UI/UX",
+    "Design graphique",
+    "Réseaux sociaux",
+    "Photo et retouche",
+    "Vidéo et motion"
+  ],
+  "projets": [
+    {
+      "id": "mg",
+      "titre": "MG — Magasin Général",
+      "categorie": "Vidéo et motion",
+      "tags": [
+        "Montage vidéo",
+        "TikTok",
+        "Charte graphique",
+        "Réseaux sociaux"
+      ],
+      "origine": "Stage PFE via GenZ Creative Agency",
+      "url": "https://mohamedtlati.netlify.app/projects/mg",
+      "medias": [
+        {
+          "type": "video",
+          "titre": "Vidéo TikTok",
+          "lecteurUrl": "https://player.mux.com/AQK8Zzm1KHGG2BlXPc9xyNf5NNYLABIzIyUovx17Wso"
+        },
+        {
+          "type": "pdf",
+          "titre": "Charte graphique MG",
+          "url": "https://mohamedtlati.netlify.app/pdfs/mg-guideline.pdf"
+        }
+      ],
+      "imageUrl": "https://mohamedtlati.netlify.app/logos/mg-logo.png",
+      "description": {
+        "FR": "Montage d’un défi TikTok et création d’une charte graphique pour Instagram.",
+        "EN": "Edited a TikTok challenge and created Instagram design guidelines."
+      }
+    },
+    {
+      "id": "real-people",
+      "titre": "Real People",
+      "categorie": "Vidéo et motion",
+      "tags": [
+        "Montage",
+        "Motion design",
+        "Réseaux sociaux"
+      ],
+      "origine": "Stage PFE via GenZ Creative Agency",
+      "url": "https://mohamedtlati.netlify.app/projects/real-people",
+      "medias": [
+        {
+          "type": "video",
+          "titre": "Vidéo promotionnelle",
+          "lecteurUrl": "https://player.mux.com/isFf8QdutIRA2CEFBSyCfcYoczAeNZRbTaEvjFEEHT4"
+        }
+      ],
+      "imageUrl": "https://mohamedtlati.netlify.app/logos/images-16.png",
+      "description": {
+        "FR": "Montage et motion design pour la vidéo promotionnelle d’une plateforme de casting.",
+        "EN": "Editing and motion design for a casting platform’s promotional video."
+      }
+    },
+    {
+      "id": "zo",
+      "titre": "ZO!",
+      "categorie": "Vidéo et motion",
+      "tags": [
+        "Animation",
+        "IA générative",
+        "Postproduction"
+      ],
+      "origine": "Stage PFE via GenZ Creative Agency",
+      "url": "https://mohamedtlati.netlify.app/projects/zo",
+      "medias": [
+        {
+          "type": "video",
+          "titre": "Brief",
+          "lecteurUrl": "https://player.mux.com/96CJh3AeMugakEJi023K2DTm5nephHcfel3mUwXoLnak"
+        },
+        {
+          "type": "video",
+          "titre": "Épisode 1",
+          "lecteurUrl": "https://player.mux.com/K3pTgBTzxhbcmDedCpO2oP02N9QFyUpbwm1mRUt4KgVE"
+        },
+        {
+          "type": "video",
+          "titre": "Épisode 2",
+          "lecteurUrl": "https://player.mux.com/znJcTxn2gMOE81h01DmqUhSaCUpEDbnFtdeg8yLIjObA"
+        },
+        {
+          "type": "video",
+          "titre": "Épisode 3",
+          "lecteurUrl": "https://player.mux.com/qmIkT99DMS02kAnWvaf1lepur8h00NsW00iMXmvJXw3A1o"
+        },
+        {
+          "type": "video",
+          "titre": "Épisode 4",
+          "lecteurUrl": "https://player.mux.com/QLmzpx6yPsOwEv3Phc7PorkeWKcjfGu9zDlel6a01ApY"
+        }
+      ],
+      "imageUrl": "https://mohamedtlati.netlify.app/logos/layer-2.png",
+      "description": {
+        "FR": "Série animée pour enfants, de la conception des personnages à la postproduction.",
+        "EN": "A children’s animated series, from character design through post-production."
+      }
+    },
+    {
+      "id": "genz",
+      "titre": "GenZ Creative Agency",
+      "categorie": "Identité visuelle",
+      "tags": [
+        "Charte graphique",
+        "Carrousels",
+        "Réseaux sociaux"
+      ],
+      "origine": "Stage PFE via GenZ Creative Agency",
+      "url": "https://mohamedtlati.netlify.app/projects/genz",
+      "medias": [
+        {
+          "type": "lien",
+          "titre": "Carrousel 1",
+          "url": "https://drive.google.com/drive/folders/1yUWrRfDKr-dVFgp3ie83p7s4jPxUbZn0?usp=drive_link"
+        },
+        {
+          "type": "lien",
+          "titre": "Carrousel 2",
+          "url": "https://drive.google.com/drive/folders/1S10DSVmYghHTa__xpSKh_p368FOMUnMN?usp=drive_link"
+        }
+      ],
+      "imageUrl": "https://mohamedtlati.netlify.app/logos/GenZ.png",
+      "description": {
+        "FR": "Charte graphique et carrousels pour les réseaux sociaux de GenZ Creative Agency.",
+        "EN": "Visual guidelines and social media carousels for GenZ Creative Agency."
+      }
+    },
+    {
+      "id": "street-mic",
+      "titre": "Street & Mic",
+      "categorie": "Identité visuelle",
+      "tags": [
+        "Logo",
+        "Charte graphique",
+        "Carrousel"
+      ],
+      "origine": "Stage PFE via GenZ Creative Agency",
+      "url": "https://mohamedtlati.netlify.app/projects/street-mic",
+      "medias": [
+        {
+          "type": "pdf",
+          "titre": "Identité visuelle Street & Mic",
+          "url": "https://mohamedtlati.netlify.app/pdfs/street-mic-identity.pdf"
+        }
+      ],
+      "imageUrl": "https://mohamedtlati.netlify.app/logos/artboard-1.png",
+      "description": {
+        "FR": "Identité visuelle bilingue pour un média tunisien de micro-trottoir.",
+        "EN": "A bilingual visual identity for a Tunisian street-interview media brand."
+      }
+    },
+    {
+      "id": "capsule-video-institutionnelle",
+      "titre": "Capsule vidéo institutionnelle",
+      "categorie": "Vidéo et motion",
+      "tags": [
+        "Réalisation",
+        "Tournage",
+        "Montage"
+      ],
+      "origine": "Stage PFE via GenZ Creative Agency",
+      "url": "https://mohamedtlati.netlify.app/projects/capsule-video-institutionnelle",
+      "medias": [],
+      "imageUrl": "https://mohamedtlati.netlify.app/logos/capsule.jpg",
+      "description": {
+        "FR": "Réalisation, éclairage et montage d’une capsule de présentation de GenZ Creative Agency.",
+        "EN": "Direction, lighting and editing for a GenZ Creative Agency presentation video."
+      }
+    },
+    {
+      "id": "gaira",
+      "titre": "Gaïra — Identité visuelle",
+      "categorie": "Identité visuelle",
+      "origine": "Behance",
+      "url": "https://www.behance.net/gallery/250106139/Gaira-Visual-identity",
+      "imageUrl": "https://mir-s3-cdn-cf.behance.net/projects/404/cac0c6250106139.Y3JvcCw4MDgsNjMyLDAsMA.png"
+    },
+    {
+      "id": "video-tunisian-brands",
+      "titre": "Video Editing — Tunisian Brands",
+      "categorie": "Vidéo et motion",
+      "origine": "Behance",
+      "url": "https://www.behance.net/gallery/249296219/Video-Editing-Tunisian-brands",
+      "imageUrl": "https://mir-s3-cdn-cf.behance.net/projects/404/cca430249296219.Y3JvcCw4MDgsNjMyLDAsMA.png"
+    },
+    {
+      "id": "mahquh-app",
+      "titre": "Mahquh — Application mobile",
+      "categorie": "UI/UX",
+      "origine": "Behance",
+      "url": "https://www.behance.net/gallery/243711871/Mahquh-Mobile-App-UXUI",
+      "imageUrl": "https://mir-s3-cdn-cf.behance.net/projects/404/7c5e14243711871.Y3JvcCwzNDU2LDI3MDMsMCwxMDY5.png"
+    },
+    {
+      "id": "mahquh-identite",
+      "titre": "Mahquh — Charte graphique",
+      "categorie": "Identité visuelle",
+      "origine": "Behance",
+      "url": "https://www.behance.net/gallery/243430443/Graphic-Charter-Mahquh",
+      "imageUrl": "https://mir-s3-cdn-cf.behance.net/projects/404/4bf201243430443.Y3JvcCwxMjYxLDk4Niw2OCww.png"
+    },
+    {
+      "id": "micminds",
+      "titre": "MicMinds — Hackathon Designs",
+      "categorie": "Design graphique",
+      "origine": "Behance",
+      "url": "https://www.behance.net/gallery/241375711/MicMinds-Hackathon-Designs",
+      "imageUrl": "https://mir-s3-cdn-cf.behance.net/projects/404/c70e27241375711.Y3JvcCwxMzgwLDEwODAsMjcwLDA.png"
+    },
+    {
+      "id": "microsoft-mic-v2",
+      "titre": "Microsoft Social Media Design — MIC v2",
+      "categorie": "Réseaux sociaux",
+      "origine": "Behance",
+      "url": "https://www.behance.net/gallery/231146799/Microsoft-Social-Media-Design-MIC-v2",
+      "imageUrl": "https://mir-s3-cdn-cf.behance.net/projects/404/e5206d231146799.Y3JvcCwxOTk5LDE1NjQsMCwxODM.png"
+    },
+    {
+      "id": "geely",
+      "titre": "GEELY — Photo manipulation",
+      "categorie": "Photo et retouche",
+      "origine": "Behance",
+      "url": "https://www.behance.net/gallery/230763411/GEELY-photo-manipulation",
+      "imageUrl": "https://mir-s3-cdn-cf.behance.net/projects/404/2f8485230763411.Y3JvcCwxOTk5LDE1NjQsMCwxNDg.png"
+    },
+    {
+      "id": "web-design",
+      "titre": "Web Design",
+      "categorie": "UI/UX",
+      "origine": "Behance",
+      "url": "https://www.behance.net/gallery/226587685/Web-Design",
+      "imageUrl": "https://mir-s3-cdn-cf.behance.net/projects/404/3da1ee226587685.Y3JvcCwxMTM4LDg5MCw3MCw0Nw.png"
+    },
+    {
+      "id": "brand-identity",
+      "titre": "Brand Identity",
+      "categorie": "Identité visuelle",
+      "origine": "Behance",
+      "url": "https://www.behance.net/gallery/227035365/Brand-Identity",
+      "imageUrl": "https://mir-s3-cdn-cf.behance.net/projects/404/84ddef227035365.Y3JvcCwxMjY1LDk5MCw2NSww.jpg"
+    },
+    {
+      "id": "product-packshot-video",
+      "titre": "Product Packshot Video",
+      "categorie": "Vidéo et motion",
+      "origine": "Behance",
+      "url": "https://www.behance.net/gallery/224511145/Product-Packshot-video",
+      "imageUrl": "https://mir-s3-cdn-cf.behance.net/projects/404/fd2123224511145.Y3JvcCwzNjQxLDI4NDgsNDQxLDA.png"
+    },
+    {
+      "id": "packshot-cosmetique",
+      "titre": "Packshot cosmetic product — Unofficiel",
+      "categorie": "Photo et retouche",
+      "origine": "Behance",
+      "url": "https://www.behance.net/gallery/224266685/Packshot-cosmetic-product-Unofficiel",
+      "imageUrl": "https://mir-s3-cdn-cf.behance.net/projects/404/a45f1a224266685.Y3JvcCwzNjQxLDI4NDgsNTQ5LDA.png"
+    },
+    {
+      "id": "necklace",
+      "titre": "Necklace — Application mobile",
+      "categorie": "UI/UX",
+      "origine": "Behance",
+      "url": "https://www.behance.net/gallery/217229579/Necklace-app-design-UXUI",
+      "imageUrl": "https://mir-s3-cdn-cf.behance.net/projects/404/495d81217229579.Y3JvcCwxNjM1LDEyNzksMTQxLDA.png"
+    },
+    {
+      "id": "al-sadaqa",
+      "titre": "Al Sadaqa — Social Media Branding",
+      "categorie": "Réseaux sociaux",
+      "origine": "Behance",
+      "url": "https://www.behance.net/gallery/211992793/Al-Sadaqa-Social-media-BRANDING-%28officiel%29",
+      "imageUrl": "https://mir-s3-cdn-cf.behance.net/projects/404/f1f46a211992793.Y3JvcCwxOTk5LDE1NjQsMCwyMTc.png"
+    },
+    {
+      "id": "microsoft-mic",
+      "titre": "Microsoft Social Media Design — MIC",
+      "categorie": "Réseaux sociaux",
+      "origine": "Behance",
+      "url": "https://www.behance.net/gallery/194361705/Microsoft-Social-Media-Design-MIC",
+      "imageUrl": "https://mir-s3-cdn-cf.behance.net/projects/404/30e77e194361705.Y3JvcCwxNDAwLDEwOTUsMCwxNTI.png"
+    },
+    {
+      "id": "social-media-restaurant",
+      "titre": "Social Media — Restaurant",
+      "categorie": "Réseaux sociaux",
+      "origine": "Behance",
+      "url": "https://www.behance.net/gallery/196675377/Social-Media-Restaurant",
+      "imageUrl": "https://mir-s3-cdn-cf.behance.net/projects/404/23389a196675377.Y3JvcCwyNDExLDE4ODYsMTAxLDA.png"
+    },
+    {
+      "id": "olympique-sidi-bouzid",
+      "titre": "Olympique Sidi Bouzid — Identity (Unofficial)",
+      "categorie": "Identité visuelle",
+      "origine": "Behance",
+      "url": "https://www.behance.net/gallery/186352385/Olympique-Sidi-Bouzid-IDENTITY-%28Unofficial%29",
+      "imageUrl": "https://mir-s3-cdn-cf.behance.net/projects/404/e60fd4186352385.Y3JvcCwxOTk5LDE1NjQsMCwyMTc.png"
+    },
+    {
+      "id": "inkwell",
+      "titre": "Inkwell Logo Concept",
+      "categorie": "Identité visuelle",
+      "origine": "Behance",
+      "url": "https://www.behance.net/gallery/178676645/Inkwell-Logo-Concept",
+      "imageUrl": "https://mir-s3-cdn-cf.behance.net/projects/404/46ac1b178676645.Y3JvcCwxNDAwLDEwOTUsMCwxNTI.png"
+    },
+    {
+      "id": "taghori",
+      "titre": "Taghori Dessah — Identité visuelle",
+      "categorie": "Identité visuelle",
+      "origine": "Behance",
+      "url": "https://www.behance.net/gallery/176936263/LOGO-BRAND-IDENTITY-TAGHORI-DESSAH",
+      "imageUrl": "https://mir-s3-cdn-cf.behance.net/projects/404/140380176936263.Y3JvcCwxNjM0LDEyNzgsMCwxNzc.png"
+    },
+    {
+      "id": "video-editing",
+      "titre": "Video Editing",
+      "categorie": "Vidéo et motion",
+      "origine": "Behance",
+      "url": "https://www.behance.net/gallery/162062989/video-editing",
+      "imageUrl": "https://mir-s3-cdn-cf.behance.net/projects/404/1cb945162062989.Y3JvcCw4MDgsNjMyLDAsMA.png"
+    },
+    {
+      "id": "photo-manipulation",
+      "titre": "Photo Manipulation",
+      "categorie": "Photo et retouche",
+      "origine": "Behance",
+      "url": "https://www.behance.net/gallery/161933875/Photo-Manipulation",
+      "imageUrl": "https://mir-s3-cdn-cf.behance.net/projects/404/d3acd9161933875.Y3JvcCwxOTk5LDE1NjQsMCwyMTc.jpg"
+    },
+    {
+      "id": "avenir-sportif-soliman",
+      "titre": "Avenir Sportif Soliman — Kits 2022",
+      "categorie": "Design graphique",
+      "origine": "Behance",
+      "url": "https://www.behance.net/gallery/130677391/Avenir-sportif-soliman-kits-2022",
+      "imageUrl": "https://mir-s3-cdn-cf.behance.net/projects/404/4f7b64130677391.Y3JvcCwxNDYxLDExNDMsMjk2LDA.png"
+    },
+    {
+      "id": "caf-champions-league",
+      "titre": "Work — CAF Champions League",
+      "categorie": "Design graphique",
+      "origine": "Behance",
+      "url": "https://www.behance.net/gallery/110494087/WORK-CAF-CHAMPIONS-LEAGUE-",
+      "imageUrl": "https://mir-s3-cdn-cf.behance.net/projects/404/ac81ef110494087.Y3JvcCwyMTAwLDE2NDIsMCwxNzY.jpg"
+    }
+  ]
+}

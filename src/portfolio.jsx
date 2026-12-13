@@ -1,17 +1,13 @@
 import React, { useState, useEffect } from 'react';
 import { ChevronDown, Menu, X } from 'lucide-react';
+import ProjectGallery from './ProjectGallery';
 
 export default function Portfolio() {
-  const [activeSection, setActiveSection] = useState('home');
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [language, setLanguage] = useState('FR');
-  const [scrollY, setScrollY] = useState(0);
-
   useEffect(() => {
-    const handleScroll = () => setScrollY(window.scrollY);
-    window.addEventListener('scroll', handleScroll);
-    return () => window.removeEventListener('scroll', handleScroll);
-  }, []);
+    document.documentElement.lang = language.toLowerCase();
+  }, [language]);
 
   const texts = {
     FR: {
@@ -29,14 +25,12 @@ export default function Portfolio() {
         tools: 'Outils & Compétences'
       },
       projects: {
-        title: 'Portfolio',
-        filters: ['Tous', 'Vidéo', 'Réseaux Sociaux', 'IA', 'Design', 'Branding']
+        title: 'Portfolio'
       },
       contact: {
         title: 'Discutons',
         subtitle: 'Créons quelque chose d\'extraordinaire',
-        email: 'medtlt29@gmail.com',
-        phone: '+216 22 008 360'
+        email: 'medtlt29@gmail.com'
       }
     },
     EN: {
@@ -54,14 +48,12 @@ export default function Portfolio() {
         tools: 'Tools & Skills'
       },
       projects: {
-        title: 'Portfolio',
-        filters: ['All', 'Video', 'Social Media', 'AI', 'Design', 'Branding']
+        title: 'Portfolio'
       },
       contact: {
         title: 'Get in Touch',
         subtitle: 'Let\'s create something amazing',
-        email: 'medtlt29@gmail.com',
-        phone: '+216 22 008 360'
+        email: 'medtlt29@gmail.com'
       }
     }
   };
@@ -77,15 +69,6 @@ export default function Portfolio() {
     { name: 'AI Tools', hours: 15, color: '#00D4FF' }
   ];
 
-  const projects = [
-    { id: 1, title: 'MG', category: 'Vidéo', color: 'from-blue-600 to-purple-600' },
-    { id: 2, title: 'Real People', category: 'Réseaux Sociaux', color: 'from-pink-600 to-red-600' },
-    { id: 3, title: 'ZO!', category: 'IA', color: 'from-yellow-600 to-orange-600' },
-    { id: 4, title: 'GenZ', category: 'Design', color: 'from-green-600 to-teal-600' },
-    { id: 5, title: 'Street & Mic', category: 'Branding', color: 'from-indigo-600 to-blue-600' },
-    { id: 6, title: 'Capsule', category: 'Vidéo', color: 'from-cyan-600 to-blue-600' }
-  ];
-
   const maxHours = Math.max(...tools.map(t => t.hours));
 
   return (
@@ -94,7 +77,7 @@ export default function Portfolio() {
       <nav className="fixed top-0 w-full backdrop-blur-md bg-slate-900/30 z-50 border-b border-slate-700/30">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between items-center h-16">
-            <a href="#" className="text-2xl font-bold bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent">
+            <a href="#home" className="text-2xl font-bold bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent">
               MT.
             </a>
             
@@ -122,7 +105,7 @@ export default function Portfolio() {
               <button onClick={() => setLanguage(language === 'FR' ? 'EN' : 'FR')} className="text-sm font-semibold">
                 {language}
               </button>
-              <button onClick={() => setMobileMenuOpen(!mobileMenuOpen)}>
+              <button aria-label={language === 'FR' ? 'Menu de navigation' : 'Navigation menu'} aria-expanded={mobileMenuOpen} onClick={() => setMobileMenuOpen(!mobileMenuOpen)}>
                 {mobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
               </button>
             </div>
@@ -146,19 +129,13 @@ export default function Portfolio() {
       </nav>
 
       {/* Hero Section */}
-      <section className="min-h-screen flex items-center justify-center px-4 pt-20 relative overflow-hidden">
+      <section id="home" className="min-h-screen flex items-center justify-center px-4 pt-20 relative overflow-hidden">
         <div className="absolute inset-0 overflow-hidden">
           <div className="absolute -top-40 -right-40 w-80 h-80 bg-cyan-500/10 rounded-full blur-3xl"></div>
           <div className="absolute -bottom-40 -left-40 w-80 h-80 bg-blue-500/10 rounded-full blur-3xl"></div>
         </div>
 
         <div className="relative z-10 max-w-4xl mx-auto text-center">
-          <div className="mb-6 inline-block">
-            <span className="px-4 py-2 rounded-full border border-cyan-400/50 text-sm font-semibold text-cyan-400">
-              Stage PFE • GenZ Creative Agency
-            </span>
-          </div>
-
           <h1 className="text-6xl md:text-8xl font-black mb-6 leading-tight">
             <span className="bg-gradient-to-r from-cyan-400 via-blue-500 to-purple-600 bg-clip-text text-transparent">
               {t.hero.title}
@@ -185,7 +162,7 @@ export default function Portfolio() {
       </section>
 
       {/* Projects Section */}
-      <section id="projects" className="py-20 px-4">
+      <section id="projects" className="scroll-mt-20 px-4 py-20">
         <div className="max-w-7xl mx-auto">
           <h2 className="text-5xl md:text-6xl font-black mb-16">
             <span className="bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent">
@@ -193,31 +170,12 @@ export default function Portfolio() {
             </span>
           </h2>
 
-          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-3 gap-4 md:gap-6">
-            {projects.map((project, idx) => (
-              <div
-                key={project.id}
-                className={`group relative h-64 md:h-72 rounded-2xl overflow-hidden cursor-pointer transform transition-all duration-300 hover:scale-105`}
-                style={{ animationDelay: `${idx * 100}ms` }}
-              >
-                <div className={`w-full h-full bg-gradient-to-br ${project.color} flex items-center justify-center relative overflow-hidden`}>
-                  <div className="absolute inset-0 bg-black/20 group-hover:bg-black/30 transition-colors"></div>
-                  
-                  <div className="relative z-10 text-center">
-                    <h3 className="text-4xl md:text-5xl font-black mb-2">{project.title}</h3>
-                    <p className="text-white/80 text-sm md:text-base font-medium">{project.category}</p>
-                  </div>
-
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
-                </div>
-              </div>
-            ))}
-          </div>
+          <ProjectGallery language={language} />
         </div>
       </section>
 
       {/* About Section */}
-      <section id="about" className="py-20 px-4">
+      <section id="about" className="scroll-mt-20 px-4 py-20">
         <div className="max-w-7xl mx-auto">
           <h2 className="text-5xl md:text-6xl font-black mb-16">
             <span className="bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent">
@@ -260,7 +218,7 @@ export default function Portfolio() {
       </section>
 
       {/* Contact Section */}
-      <section id="contact" className="py-20 px-4">
+      <section id="contact" className="scroll-mt-20 px-4 py-20">
         <div className="max-w-4xl mx-auto">
           <div className="relative">
             <div className="absolute inset-0 bg-gradient-to-r from-cyan-500/10 to-blue-500/10 rounded-3xl blur-2xl"></div>
@@ -276,19 +234,13 @@ export default function Portfolio() {
               <div className="space-y-6">
                 <div>
                   <p className="text-slate-400 text-sm uppercase tracking-wider mb-2">Email</p>
-                  <a href={`mailto:${t.contact.email}`} className="text-2xl font-bold hover:text-cyan-400 transition-colors">
+                  <a href={`mailto:${t.contact.email}`} className="break-all text-lg font-bold hover:text-cyan-400 sm:text-2xl">
                     {t.contact.email}
-                  </a>
-                </div>
-                <div>
-                  <p className="text-slate-400 text-sm uppercase tracking-wider mb-2">Téléphone</p>
-                  <a href={`tel:${t.contact.phone}`} className="text-2xl font-bold hover:text-cyan-400 transition-colors">
-                    {t.contact.phone}
                   </a>
                 </div>
               </div>
 
-              <div className="flex gap-4 mt-12">
+              <div className="flex flex-wrap gap-4 mt-12">
                 <a href="https://behance.net/Mohamedtlati" target="_blank" rel="noopener noreferrer"
                   className="px-6 py-3 bg-cyan-500/20 hover:bg-cyan-500/30 border border-cyan-400 rounded-lg transition-all font-semibold">
                   Behance
